@@ -1,13 +1,13 @@
 # SLA Violation Prediction
 
 **Context:**  
-This project was developed as part of the M2 Internship – Code Evaluation – LLMs for SLA at **EasyVista**.  
+This project was developed as a test task for the M2 Internship – Code Evaluation – LLMs for SLA at **EasyVista**.  
 
 **Objective:**  
 The goal is to predict whether an SLA will be violated based on its **Title** and **Description**. Two machine learning models were trained and compared:  
 
 1. **XGBoost Classifier** using TF-IDF features.
-2. **BiLSTM on embeddings**.  
+2. **BiLSTM** on embeddings.  
 
 The notebook includes an exploratory data analysis (EDA), preprocessing, model training, evaluation, and comparison of results.
 
