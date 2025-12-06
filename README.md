@@ -21,11 +21,7 @@ The notebook includes an exploratory data analysis (EDA), preprocessing, model t
 
 ## How to Run
 
-1. Make sure you have **Python 3.10+** installed with the necessary libraries. You can install dependencies using:  
-
-```bash
-pip install -r requirements.txt
-```
+1. Make sure you have **Python 3.10+** installed with the necessary libraries. 
 
 Open the Jupyter Notebook:
 ```
